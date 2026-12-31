@@ -1,0 +1,115 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,48,1
+Style: Call,Patrick Hand,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,7,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.34,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Hamare {\c&HFFFFFF&}paas {\c&HFFFFFF&}napkin {\c&HA8EFFF&}khatam
+Dialogue: 0,0:00:00.34,0:00:00.43,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}ho {\alpha&HFF&}gaye{\alpha&H00&} {\alpha&HFF&}hain.{\alpha&H00&}
+Dialogue: 0,0:00:00.43,0:00:00.60,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}ho {\c&HA8EFFF&}gaye {\alpha&HFF&}hain.{\alpha&H00&}
+Dialogue: 0,0:00:00.60,0:00:01.01,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}ho {\c&HFFFFFF&}gaye {\c&HA8EFFF&}hain.
+Dialogue: 0,0:00:05.55,0:00:05.81,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Maze {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}khaiye,{\alpha&H00&} {\alpha&HFF&}sir.{\alpha&H00&}
+Dialogue: 0,0:00:05.81,0:00:05.96,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Maze {\c&HA8EFFF&}se {\alpha&HFF&}khaiye,{\alpha&H00&} {\alpha&HFF&}sir.{\alpha&H00&}
+Dialogue: 0,0:00:05.96,0:00:06.34,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Maze {\c&HFFFFFF&}se {\c&HA8EFFF&}khaiye, {\alpha&HFF&}sir.{\alpha&H00&}
+Dialogue: 0,0:00:06.34,0:00:06.79,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Maze {\c&HFFFFFF&}se {\c&HFFFFFF&}khaiye, {\c&HA8EFFF&}sir.
+Dialogue: 0,0:00:09.75,0:00:10.09,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Kitna {\alpha&HFF&}cheesy{\alpha&H00&} {\alpha&HFF&}hai{\alpha&H00&} {\alpha&HFF&}na?{\alpha&H00&}
+Dialogue: 0,0:00:10.09,0:00:10.49,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Kitna {\c&HA8EFFF&}cheesy {\alpha&HFF&}hai{\alpha&H00&} {\alpha&HFF&}na?{\alpha&H00&}
+Dialogue: 0,0:00:10.49,0:00:10.70,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Kitna {\c&HFFFFFF&}cheesy {\c&HA8EFFF&}hai {\alpha&HFF&}na?{\alpha&H00&}
+Dialogue: 0,0:00:10.70,0:00:11.11,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Kitna {\c&HFFFFFF&}cheesy {\c&HFFFFFF&}hai {\c&HA8EFFF&}na?
+Dialogue: 0,0:00:11.08,0:00:11.18,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Ye {\alpha&HFF&}lijiye,{\alpha&H00&}
+Dialogue: 0,0:00:11.18,0:00:11.72,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Ye {\c&HA8EFFF&}lijiye,
+Dialogue: 0,0:00:11.72,0:00:11.91,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}maze {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}khaiye.{\alpha&H00&}
+Dialogue: 0,0:00:11.91,0:00:12.01,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}maze {\c&HA8EFFF&}se {\alpha&HFF&}khaiye.{\alpha&H00&}
+Dialogue: 0,0:00:12.01,0:00:12.53,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}maze {\c&HFFFFFF&}se {\c&HA8EFFF&}khaiye.
+Dialogue: 0,0:00:22.68,0:00:22.96,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HA8EFFF&}Paisay {\alpha&HFF&}nikalo!{\alpha&H00&}
+Dialogue: 0,0:00:22.96,0:00:23.40,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Paisay {\c&HA8EFFF&}nikalo!
+Dialogue: 0,0:00:23.40,0:00:23.50,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Ye {\alpha&HFF&}chhapa{\alpha&H00&} {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:23.50,0:00:23.74,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Ye {\c&HA8EFFF&}chhapa {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:23.74,0:00:24.13,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Ye {\c&HFFFFFF&}chhapa {\c&HA8EFFF&}hai!
+Dialogue: 0,0:00:24.81,0:00:26.05,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HA8EFFF&}Ryder! {\alpha&HFF&}Phir{\alpha&H00&} {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}nahi!{\alpha&H00&}
+Dialogue: 0,0:00:26.05,0:00:26.32,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ryder! {\c&HA8EFFF&}Phir {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}nahi!{\alpha&H00&}
+Dialogue: 0,0:00:26.32,0:00:26.48,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ryder! {\c&HFFFFFF&}Phir {\c&HA8EFFF&}se {\alpha&HFF&}nahi!{\alpha&H00&}
+Dialogue: 0,0:00:26.48,0:00:27.00,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ryder! {\c&HFFFFFF&}Phir {\c&HFFFFFF&}se {\c&HA8EFFF&}nahi!
+Dialogue: 0,0:00:26.39,0:00:26.53,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HA8EFFF&}Ye {\alpha&HFF&}main{\alpha&H00&} {\alpha&HFF&}nahi{\alpha&H00&} {\alpha&HFF&}hun,{\alpha&H00&} {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:26.53,0:00:26.77,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Ye {\c&HA8EFFF&}main {\alpha&HFF&}nahi{\alpha&H00&} {\alpha&HFF&}hun,{\alpha&H00&} {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:26.77,0:00:27.00,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Ye {\c&HFFFFFF&}main {\c&HA8EFFF&}nahi {\alpha&HFF&}hun,{\alpha&H00&} {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:27.00,0:00:27.19,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Ye {\c&HFFFFFF&}main {\c&HFFFFFF&}nahi {\c&HA8EFFF&}hun, {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:27.19,0:00:27.89,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Ye {\c&HFFFFFF&}main {\c&HFFFFFF&}nahi {\c&HFFFFFF&}hun, {\c&HA8EFFF&}bewakoof!
+Dialogue: 0,0:00:27.68,0:00:27.87,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HA8EFFF&}Itna {\alpha&HFF&}chhota{\alpha&H00&} {\alpha&HFF&}aur{\alpha&H00&} {\alpha&HFF&}koi{\alpha&H00&}
+Dialogue: 0,0:00:27.87,0:00:28.15,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Itna {\c&HA8EFFF&}chhota {\alpha&HFF&}aur{\alpha&H00&} {\alpha&HFF&}koi{\alpha&H00&}
+Dialogue: 0,0:00:28.15,0:00:28.31,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Itna {\c&HFFFFFF&}chhota {\c&HA8EFFF&}aur {\alpha&HFF&}koi{\alpha&H00&}
+Dialogue: 0,0:00:28.31,0:00:28.55,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Itna {\c&HFFFFFF&}chhota {\c&HFFFFFF&}aur {\c&HA8EFFF&}koi
+Dialogue: 0,0:00:28.55,0:00:28.77,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}nahi {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:28.77,0:00:29.25,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}nahi {\c&HA8EFFF&}hai!
+Dialogue: 0,0:00:29.25,0:00:29.44,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Mujhe {\alpha&HFF&}tumhare{\alpha&H00&} {\alpha&HFF&}baap{\alpha&H00&} {\alpha&HFF&}par{\alpha&H00&}
+Dialogue: 0,0:00:29.44,0:00:29.71,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Mujhe {\c&HA8EFFF&}tumhare {\alpha&HFF&}baap{\alpha&H00&} {\alpha&HFF&}par{\alpha&H00&}
+Dialogue: 0,0:00:29.71,0:00:29.87,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Mujhe {\c&HFFFFFF&}tumhare {\c&HA8EFFF&}baap {\alpha&HFF&}par{\alpha&H00&}
+Dialogue: 0,0:00:29.87,0:00:30.10,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Mujhe {\c&HFFFFFF&}tumhare {\c&HFFFFFF&}baap {\c&HA8EFFF&}par
+Dialogue: 0,0:00:30.10,0:00:30.33,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}taras {\alpha&HFF&}aata{\alpha&H00&} {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:30.33,0:00:30.52,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}taras {\c&HA8EFFF&}aata {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:30.52,0:00:30.92,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}taras {\c&HFFFFFF&}aata {\c&HA8EFFF&}hai!
+Dialogue: 0,0:00:31.42,0:00:31.62,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HA8EFFF&}CJ: {\c&HA8EFFF&}beh***, {\alpha&HFF&}tum{\alpha&H00&} {\alpha&HFF&}pagal{\alpha&H00&} {\alpha&HFF&}ho!{\alpha&H00&}
+Dialogue: 0,0:00:31.62,0:00:31.97,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HA8EFFF&}CJ: {\c&HFFFFFF&}beh***, {\c&HA8EFFF&}tum {\alpha&HFF&}pagal{\alpha&H00&} {\alpha&HFF&}ho!{\alpha&H00&}
+Dialogue: 0,0:00:31.97,0:00:32.17,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HA8EFFF&}CJ: {\c&HFFFFFF&}beh***, {\c&HFFFFFF&}tum {\c&HA8EFFF&}pagal {\alpha&HFF&}ho!{\alpha&H00&}
+Dialogue: 0,0:00:32.17,0:00:33.11,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HA8EFFF&}CJ: {\c&HFFFFFF&}beh***, {\c&HFFFFFF&}tum {\c&HFFFFFF&}pagal {\c&HA8EFFF&}ho!
+Dialogue: 0,0:00:33.11,0:00:33.24,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HA8EFFF&}Chalo {\alpha&HFF&}yahan{\alpha&H00&} {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}niklein!{\alpha&H00&}
+Dialogue: 0,0:00:33.24,0:00:33.37,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HFFFFFF&}Chalo {\c&HA8EFFF&}yahan {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}niklein!{\alpha&H00&}
+Dialogue: 0,0:00:33.37,0:00:33.45,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HFFFFFF&}Chalo {\c&HFFFFFF&}yahan {\c&HA8EFFF&}se {\alpha&HFF&}niklein!{\alpha&H00&}
+Dialogue: 0,0:00:33.43,0:00:33.86,Cap,,0,0,0,,{\q2\an2\pos(960,968)}{\c&HFFFFFF&}Chalo {\c&HFFFFFF&}yahan {\c&HFFFFFF&}se {\c&HA8EFFF&}niklein!
+Dialogue: 0,0:00:33.58,0:00:33.89,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HA8EFFF&}Wahi {\alpha&HFF&}purana{\alpha&H00&} {\alpha&HFF&}CJ!{\alpha&H00&}
+Dialogue: 0,0:00:33.89,0:00:34.33,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Wahi {\c&HA8EFFF&}purana {\alpha&HFF&}CJ!{\alpha&H00&}
+Dialogue: 0,0:00:34.33,0:00:34.77,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Wahi {\c&HFFFFFF&}purana {\c&HA8EFFF&}CJ!
+Dialogue: 0,0:00:34.77,0:00:35.72,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Bewakoof! {\alpha&HFF&}Bilkul{\alpha&H00&} {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:35.72,0:00:36.09,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Bewakoof! {\c&HA8EFFF&}Bilkul {\alpha&HFF&}bewakoof!{\alpha&H00&}
+Dialogue: 0,0:00:36.09,0:00:36.89,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Bewakoof! {\c&HFFFFFF&}Bilkul {\c&HA8EFFF&}bewakoof!
+Dialogue: 0,0:00:37.08,0:00:37.23,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Oh {\alpha&HFF&}beh***,{\alpha&H00&} {\alpha&HFF&}bhaago!{\alpha&H00&}
+Dialogue: 0,0:00:37.23,0:00:37.62,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Oh {\c&HA8EFFF&}beh***, {\alpha&HFF&}bhaago!{\alpha&H00&}
+Dialogue: 0,0:00:37.62,0:00:38.26,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Oh {\c&HFFFFFF&}beh***, {\c&HA8EFFF&}bhaago!
+Dialogue: 0,0:00:42.43,0:00:42.62,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HA8EFFF&}Ye {\alpha&HFF&}pizza{\alpha&H00&} {\alpha&HFF&}ki{\alpha&H00&} {\alpha&HFF&}dukaan{\alpha&H00&}
+Dialogue: 0,0:00:42.62,0:00:42.84,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ye {\c&HA8EFFF&}pizza {\alpha&HFF&}ki{\alpha&H00&} {\alpha&HFF&}dukaan{\alpha&H00&}
+Dialogue: 0,0:00:42.84,0:00:42.95,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ye {\c&HFFFFFF&}pizza {\c&HA8EFFF&}ki {\alpha&HFF&}dukaan{\alpha&H00&}
+Dialogue: 0,0:00:42.95,0:00:43.21,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Pizza Clerk: {\c&HFFFFFF&}Ye {\c&HFFFFFF&}pizza {\c&HFFFFFF&}ki {\c&HA8EFFF&}dukaan
+Dialogue: 0,0:00:43.21,0:00:43.35,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}koi {\alpha&HFF&}kamzor{\alpha&H00&} {\alpha&HFF&}nahi{\alpha&H00&} {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:43.35,0:00:43.61,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}koi {\c&HA8EFFF&}kamzor {\alpha&HFF&}nahi{\alpha&H00&} {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:43.61,0:00:43.79,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}koi {\c&HFFFFFF&}kamzor {\c&HA8EFFF&}nahi {\alpha&HFF&}hai!{\alpha&H00&}
+Dialogue: 0,0:00:43.79,0:00:44.18,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}koi {\c&HFFFFFF&}kamzor {\c&HFFFFFF&}nahi {\c&HA8EFFF&}hai!
+Dialogue: 0,0:00:44.07,0:00:44.76,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Tumhari...
+Dialogue: 0,0:00:48.18,0:00:48.36,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HA8EFFF&}Kis {\alpha&HFF&}ka{\alpha&H00&} {\alpha&HFF&}intezar{\alpha&H00&} {\alpha&HFF&}kar{\alpha&H00&}
+Dialogue: 0,0:00:48.36,0:00:48.50,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Kis {\c&HA8EFFF&}ka {\alpha&HFF&}intezar{\alpha&H00&} {\alpha&HFF&}kar{\alpha&H00&}
+Dialogue: 0,0:00:48.50,0:00:48.89,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Kis {\c&HFFFFFF&}ka {\c&HA8EFFF&}intezar {\alpha&HFF&}kar{\alpha&H00&}
+Dialogue: 0,0:00:48.89,0:00:49.07,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFB3D8&}Ryder: {\c&HFFFFFF&}Kis {\c&HFFFFFF&}ka {\c&HFFFFFF&}intezar {\c&HA8EFFF&}kar
+Dialogue: 0,0:00:49.07,0:00:49.31,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}rahe {\alpha&HFF&}ho,{\alpha&H00&}
+Dialogue: 0,0:00:49.31,0:00:49.79,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}rahe {\c&HA8EFFF&}ho,
+Dialogue: 0,0:00:49.79,0:00:50.08,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}bewakoof? {\alpha&HFF&}Hamein{\alpha&H00&} {\alpha&HFF&}Grove{\alpha&H00&} {\alpha&HFF&}wapas{\alpha&H00&}
+Dialogue: 0,0:00:50.08,0:00:50.30,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}bewakoof? {\c&HA8EFFF&}Hamein {\alpha&HFF&}Grove{\alpha&H00&} {\alpha&HFF&}wapas{\alpha&H00&}
+Dialogue: 0,0:00:50.30,0:00:50.48,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}bewakoof? {\c&HFFFFFF&}Hamein {\c&HA8EFFF&}Grove {\alpha&HFF&}wapas{\alpha&H00&}
+Dialogue: 0,0:00:50.48,0:00:50.67,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}bewakoof? {\c&HFFFFFF&}Hamein {\c&HFFFFFF&}Grove {\c&HA8EFFF&}wapas
+Dialogue: 0,0:00:50.67,0:00:50.75,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}le {\alpha&HFF&}chalo,{\alpha&H00&} {\alpha&HFF&}beh***!{\alpha&H00&}
+Dialogue: 0,0:00:50.75,0:00:50.94,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}le {\c&HA8EFFF&}chalo, {\alpha&HFF&}beh***!{\alpha&H00&}
+Dialogue: 0,0:00:50.94,0:00:51.41,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}le {\c&HFFFFFF&}chalo, {\c&HA8EFFF&}beh***!
+Dialogue: 0,0:01:37.08,0:01:37.33,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Sweet {\alpha&HFF&}se{\alpha&H00&} {\alpha&HFF&}mil{\alpha&H00&} {\alpha&HFF&}lena.{\alpha&H00&}
+Dialogue: 0,0:01:37.33,0:01:37.45,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Sweet {\c&HA8EFFF&}se {\alpha&HFF&}mil{\alpha&H00&} {\alpha&HFF&}lena.{\alpha&H00&}
+Dialogue: 0,0:01:37.45,0:01:37.61,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Sweet {\c&HFFFFFF&}se {\c&HA8EFFF&}mil {\alpha&HFF&}lena.{\alpha&H00&}
+Dialogue: 0,0:01:37.61,0:01:38.00,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Sweet {\c&HFFFFFF&}se {\c&HFFFFFF&}mil {\c&HA8EFFF&}lena.
+Dialogue: 0,0:01:38.00,0:01:38.09,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Wo {\alpha&HFF&}us{\alpha&H00&} {\alpha&HFF&}graffiti{\alpha&H00&} {\alpha&HFF&}ke{\alpha&H00&}
+Dialogue: 0,0:01:38.09,0:01:38.18,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Wo {\c&HA8EFFF&}us {\alpha&HFF&}graffiti{\alpha&H00&} {\alpha&HFF&}ke{\alpha&H00&}
+Dialogue: 0,0:01:38.18,0:01:38.49,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Wo {\c&HFFFFFF&}us {\c&HA8EFFF&}graffiti {\alpha&HFF&}ke{\alpha&H00&}
+Dialogue: 0,0:01:38.49,0:01:38.58,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Wo {\c&HFFFFFF&}us {\c&HFFFFFF&}graffiti {\c&HA8EFFF&}ke
+Dialogue: 0,0:01:38.58,0:01:38.78,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}baare {\alpha&HFF&}mein{\alpha&H00&} {\alpha&HFF&}bhi{\alpha&H00&} {\alpha&HFF&}bol{\alpha&H00&}
+Dialogue: 0,0:01:38.78,0:01:38.94,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}baare {\c&HA8EFFF&}mein {\alpha&HFF&}bhi{\alpha&H00&} {\alpha&HFF&}bol{\alpha&H00&}
+Dialogue: 0,0:01:38.94,0:01:39.06,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}baare {\c&HFFFFFF&}mein {\c&HA8EFFF&}bhi {\alpha&HFF&}bol{\alpha&H00&}
+Dialogue: 0,0:01:39.06,0:01:39.19,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}baare {\c&HFFFFFF&}mein {\c&HFFFFFF&}bhi {\c&HA8EFFF&}bol
+Dialogue: 0,0:01:39.19,0:01:39.35,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}raha {\alpha&HFF&}tha.{\alpha&H00&}
+Dialogue: 0,0:01:39.35,0:01:39.73,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}raha {\c&HA8EFFF&}tha.
+Dialogue: 0,0:01:41.56,0:01:41.68,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HA8EFFF&}Baad {\alpha&HFF&}mein{\alpha&H00&} {\alpha&HFF&}milte{\alpha&H00&} {\alpha&HFF&}hain,{\alpha&H00&} {\alpha&HFF&}bhai.{\alpha&H00&}
+Dialogue: 0,0:01:41.68,0:01:41.81,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Baad {\c&HA8EFFF&}mein {\alpha&HFF&}milte{\alpha&H00&} {\alpha&HFF&}hain,{\alpha&H00&} {\alpha&HFF&}bhai.{\alpha&H00&}
+Dialogue: 0,0:01:41.81,0:01:41.96,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Baad {\c&HFFFFFF&}mein {\c&HA8EFFF&}milte {\alpha&HFF&}hain,{\alpha&H00&} {\alpha&HFF&}bhai.{\alpha&H00&}
+Dialogue: 0,0:01:41.96,0:01:42.09,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Baad {\c&HFFFFFF&}mein {\c&HFFFFFF&}milte {\c&HA8EFFF&}hain, {\alpha&HFF&}bhai.{\alpha&H00&}
+Dialogue: 0,0:01:42.09,0:01:42.46,Cap,,0,0,0,,{\q2\an2\pos(960,1024)}{\c&HFFFFFF&}Baad {\c&HFFFFFF&}mein {\c&HFFFFFF&}milte {\c&HFFFFFF&}hain, {\c&HA8EFFF&}bhai.
