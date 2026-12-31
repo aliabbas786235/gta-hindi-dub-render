@@ -15,7 +15,7 @@ jobs:
       - name: Install ffmpeg fonts
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - name: Render
-        run: python3 gh_render.py
+        run: python3 gh_render2.py
       - name: Upload result
         uses: actions/upload-artifact@v4
         with:
