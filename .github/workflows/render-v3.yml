@@ -1,0 +1,98 @@
+name: render-v3
+on:
+  workflow_dispatch:
+    inputs:
+      segments:
+        description: 'Segments comma list, maslan 1,2,3,4,6,7'
+        required: true
+        default: '0,1,2,3,4,5,6,7'
+      merge:
+        description: 'Merge job chalao'
+        type: boolean
+        default: false
+      prev_run_id:
+        description: 'Pichli run id jahan se baaki segment artifacts lene hain'
+        required: false
+        default: ''
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        seg: ${{ fromJSON(format('[{0}]', inputs.segments)) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            render-v2/seg-${{ matrix.seg }}
+            render-v3/captions
+            render-v2/font.ttf
+          sparse-checkout-cone-mode: false
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null && ffmpeg -version | head -1
+      - name: Join chunks and render segment
+        env:
+          SEG: ${{ matrix.seg }}
+        run: |
+          set -e
+          STARTS=(0 137.633333 268.466666 402.683333 536.15 670.3 804.35 938.7)
+          START=${STARTS[$SEG]}
+          cat render-v2/seg-$SEG/part-* > seg-src.mp4
+          ls -lh seg-src.mp4
+          mkdir -p fonts && cp render-v2/font.ttf fonts/ && curl -sL -o fonts/PatrickHand.ttf https://github.com/google/fonts/raw/main/ofl/patrickhand/PatrickHand-Regular.ttf && ls -lh fonts/
+          CROP_A=$(python3 -c "print(480.8-$START)")
+          CROP_B=$(python3 -c "print(486.8-$START)")
+          ffmpeg -v error -stats -i seg-src.mp4 \
+            -filter_complex "[0:v]split[a][b];[b]crop=1600:900:320:0,scale=1920:1080[c];[a][c]overlay=0:0:enable='between(t,$CROP_A,$CROP_B)',ass=render-v3/captions/seg-$SEG.ass:fontsdir=fonts[v]" \
+            -map "[v]" -an -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 60 \
+            seg-$SEG.mp4 -y
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 seg-$SEG.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: seg-${{ matrix.seg }}.mp4
+          retention-days: 7
+          compression-level: 0
+  merge:
+    needs: render
+    if: always() && inputs.merge && (needs.render.result == 'success' || needs.render.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            render-v2/audio
+          sparse-checkout-cone-mode: false
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Download previous run segments
+        if: inputs.prev_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          run-id: ${{ inputs.prev_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download this run segments
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+      - name: Merge with audio
+        run: |
+          set -e
+          cat render-v2/audio/part-* > audio.opus && ls -lh seg-*.mp4 audio.opus
+          printf "file 'seg-0.mp4'\nfile 'seg-1.mp4'\nfile 'seg-2.mp4'\nfile 'seg-3.mp4'\nfile 'seg-4.mp4'\nfile 'seg-5.mp4'\nfile 'seg-6.mp4'\nfile 'seg-7.mp4'\n" > list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i audio.opus \
+            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 \
+            -movflags +faststart -t 1071.705 episode1-final-v3.mp4 -y
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height -of default=noprint_wrappers=1 episode1-final-v3.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode1-final-v3
+          path: episode1-final-v3.mp4
+          retention-days: 7
+          compression-level: 0
