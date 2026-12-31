@@ -1,0 +1,26 @@
+name: explainer-v2-render
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download explainer-v2 --repo ${{ github.repository }} --pattern '*'
+          ls -lh
+          unzip -o package.zip
+          ls -lh
+      - name: Install ffmpeg fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Render
+        run: python3 gh_render.py
+      - name: Upload result
+        uses: actions/upload-artifact@v4
+        with:
+          name: explainer-v2-segs
+          path: |
+            seg0-v2.mp4
+            seg3-v2.mp4
