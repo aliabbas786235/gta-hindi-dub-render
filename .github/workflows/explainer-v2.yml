@@ -5,13 +5,12 @@ jobs:
   render:
     runs-on: ubuntu-latest
     steps:
-      - name: Download assets
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+      - name: Assemble inputs
         run: |
-          gh release download explainer-v2 --repo ${{ github.repository }} --pattern '*'
-          ls -lh
-          unzip -o package.zip
+          cat inputs/seg0part-* > clean-seg0.mp4
+          cp inputs/clean-seg3.mp4 .
+          unzip -o inputs/package.zip
           ls -lh
       - name: Install ffmpeg fonts
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
