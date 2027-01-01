@@ -1,0 +1,50 @@
+name: bsroformer-sfx
+on: workflow_dispatch
+jobs:
+  separate:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "audio-separator[cpu]" --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: cut chunk
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 input/enhanced.mp3)
+          python3 -c "d=float('$DUR'); p=${{matrix.part}}; print(f'{d/4*p:.3f} {d/4:.3f}')" > /tmp/cut.txt
+          read START LEN < /tmp/cut.txt
+          ffmpeg -y -v error -ss $START -t $LEN -i input/enhanced.mp3 -ar 44100 chunk.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 chunk.wav
+      - name: separate BS-RoFormer
+        run: |
+          audio-separator chunk.wav --model_filename model_bs_roformer_ep_317_sdr_12.9755.ckpt --output_dir out --output_format WAV
+          ls -lh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sfx-part-${{matrix.part}}
+          path: out/*Instrumental*.wav
+  merge:
+    needs: separate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: parts}
+      - name: concat
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls -R parts
+          for i in 0 1 2 3; do echo "file '$(ls parts/sfx-part-$i/*.wav)'" >> list.txt; done
+          cat list.txt
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c:a pcm_s16le sfx-only-bsroformer.wav
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 sfx-only-bsroformer.wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sfx-only-bsroformer
+          path: sfx-only-bsroformer.wav
